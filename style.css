@@ -1642,3 +1642,12 @@ aside .shade {
 .trend h1:not(.danger) {
   color: var(--text);
 }
+.releaseStatus {
+  display: block;
+  padding: 0 16px 10px;
+  color: var(--dim);
+  font-size: 13px;
+}
+.connect .releaseStatus {
+  padding-left: 0;
+}
