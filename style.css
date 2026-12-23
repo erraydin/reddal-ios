@@ -1651,7 +1651,3 @@ aside .shade {
 .connect .releaseStatus {
   padding-left: 0;
 }
-.connect progress {
-  width: 100%;
-  accent-color: var(--volt);
-}
