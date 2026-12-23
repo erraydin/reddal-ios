@@ -376,3 +376,18 @@ aside header {
   background: var(--ink);
   z-index: 1;
 }
+.connect {
+  min-height: calc(100dvh - var(--top) - var(--bottom));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 6px;
+  border: 0;
+}
+.connect p {
+  line-height: 1.55;
+}
+.connect b {
+  letter-spacing: 2px;
+  font-size: 14px;
+}
