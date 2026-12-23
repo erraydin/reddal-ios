@@ -493,12 +493,19 @@ aside {
 .cloud.danger {
   box-shadow: inset 0 0 0 1px var(--danger);
 }
-.spin {
-  animation: spin 0.9s linear infinite;
+.cloudRotor {
+  color: var(--volt);
+  transform-origin: 14px 14.5px;
+  animation: cloudTurn 1s linear infinite;
 }
-@keyframes spin {
+@keyframes cloudTurn {
   to {
-    transform: translate(-50%, -35%) rotate(360deg);
+    transform: rotate(1turn);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cloudRotor {
+    animation: none;
   }
 }
 .links {
